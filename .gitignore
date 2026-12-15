@@ -1,0 +1,11 @@
+# Experimental data and generated outputs
+data/raw/
+*.xls
+*.xlsx
+*.xlsm
+recovery_results*
+*_Y_Strain_vs_Time.xlsx
+
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/
