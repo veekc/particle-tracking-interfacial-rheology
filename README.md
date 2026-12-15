@@ -18,7 +18,10 @@ The workflows are separate so each can be used or adapted independently.
 
 | Particle tracking | Strain decomposition |
 |---|---|
-| ![Example particle trajectories](assets/particle_trajectories.png) | ![Schematic interfacial recovery rheology](assets/interfacial_recovery_schematic.png) |
+| ![Example particle trajectories](assets/particle_trajectories.png) <img width="385" height="384" alt="image" src="https://github.com/user-attachments/assets/cd4b0946-4c2c-4e68-b293-e12eb583bb4d" />
+<img width="470" height="385" alt="image" src="https://github.com/user-attachments/assets/3387f211-cac5-4209-b7c3-9ee6bcac4dbb" />
+ | ![Schematic interfacial recovery rheology](assets/interfacial_recovery_schematic.png) | <img width="683" height="700" alt="image" src="https://github.com/user-attachments/assets/4d02748e-54d2-441c-88db-08ea790d36de" />
+
 
 More supplied figures are in [`assets/`](assets/), including the microscopy
 frame, detections, displacement plot, modulus sweep, and an authorized first
