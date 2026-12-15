@@ -10,7 +10,7 @@ interfacial strain and recovery rheology:
 2. **Recovery rheology** — split measured strain into recoverable and
    unrecoverable components, combine it with rheometer time-sweep data, and
    calculate interfacial storage and loss moduli.
-<img width="65.2" height="82.9" alt="image" src="https://github.com/user-attachments/assets/844fdeee-4757-4114-a6d3-623dc1d748ab" />
+<img width="326" height="414.5" alt="image" src="https://github.com/user-attachments/assets/844fdeee-4757-4114-a6d3-623dc1d748ab" />
 
 The workflows are separate so each can be used or adapted independently.
 
