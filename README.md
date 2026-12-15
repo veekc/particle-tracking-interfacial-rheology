@@ -14,18 +14,44 @@ interfacial strain and recovery rheology:
 
 The workflows are separate so each can be used or adapted independently.
 
-## Example figures
+## Workflows
 
-| Particle tracking | Strain decomposition |
-|---|---|
-| ![Example particle trajectories](assets/particle_trajectories.png) <img width="385" height="384" alt="image" src="https://github.com/user-attachments/assets/cd4b0946-4c2c-4e68-b293-e12eb583bb4d" /> <img width="683" height="700" alt="image" src="https://github.com/user-attachments/assets/4d02748e-54d2-441c-88db-08ea790d36de" /> <img width="470" height="385" alt="image" src="https://github.com/user-attachments/assets/3387f211-cac5-4209-b7c3-9ee6bcac4dbb" />
+This project contains two complementary workflows: one converts microscopy
+images into particle trajectories and strain data; the other analyzes
+interfacial recovery rheology.
 
- | ![Schematic interfacial recovery rheology](assets/interfacial_recovery_schematic.png) | 
+### 1. Particle tracking and strain
 
+Detect particles, link them into trajectories, correct for drift, and convert
+displacement from pixels to micrometers and strain.
 
-More supplied figures are in [`assets/`](assets/), including the microscopy
-frame, detections, displacement plot, modulus sweep, and an authorized first
-page preview of the related paper.
+<table>
+  <tr>
+    <td align="center"><img src="assets/microscopy_particles.png" width="300" alt="Microscopy image of particles"><br><sub>Microscopy image</sub></td>
+    <td align="center"><img src="assets/particle_detections.png" width="300" alt="Detected particles"><br><sub>Particle detections</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/particle_trajectories.png" width="300" alt="Tracked particle trajectories"><br><sub>Particle trajectories</sub></td>
+    <td align="center"><img src="assets/particle_displacement.png" width="300" alt="Particle displacement over time"><br><sub>Displacement over time</sub></td>
+  </tr>
+</table>
+
+### 2. Interfacial recovery rheology
+
+Use strain-recovery data and rheometer time-sweep measurements to estimate
+recoverable and unrecoverable contributions, then calculate interfacial
+storage and loss moduli.
+
+<table>
+  <tr>
+    <td align="center"><img src="assets/interfacial_recovery_schematic.png" width="420" alt="Schematic of interfacial recovery rheology"><br><sub>Strain-decomposition schematic</sub></td>
+    <td align="center"><img src="assets/moduli_strain_sweep.png" width="420" alt="Interfacial moduli versus strain"><br><sub>Example modulus-versus-strain plot</sub></td>
+  </tr>
+</table>
+
+The workflows are provided separately so you can run or adapt each one
+independently. Example figures are illustrative; validate the calibration and
+analysis settings against your own experiment.
 
 ## Files
 
